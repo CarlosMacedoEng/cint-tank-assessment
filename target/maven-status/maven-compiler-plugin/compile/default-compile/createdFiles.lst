@@ -1,0 +1,5 @@
+com\cint\tanks\domain\TankSystem.class
+com\cint\tanks\Main.class
+com\cint\tanks\service\TankFlowCalculator.class
+com\cint\tanks\model\Result.class
+com\cint\tanks\benchmark\TankFlowBenchmark.class
